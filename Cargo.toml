@@ -1,0 +1,16 @@
+[package]
+name = "encrypt_pro"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+tinyfiledialogs = "3.9.1"
+rand = "0.8"
+argon2 = "0.5"
+chacha20poly1305 = { version = "0.10", features = ["alloc"] }
+sha2 = "0.10"
+mac_address = "1.1"
+tempfile = "3.10"
+zeroize = "1.8"
+windows = { version = "0.58", features = ["Win32_System_Diagnostics_Debug"] }

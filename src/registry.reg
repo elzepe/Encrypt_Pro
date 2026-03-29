@@ -1,0 +1,18 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\*\shell\EncryptFileWithRust]
+@="Encrypt with My App"
+; Native Windows icon: Closed Padlock
+"Icon"="shell32.dll,47"
+
+[HKEY_CLASSES_ROOT\*\shell\EncryptFileWithRust\command]
+; NOTE: .reg files do not support relative paths. You must replace %RUTA_AL_EXE% with the absolute path.
+@="\"%RUTA_AL_EXE%\" \"encrypt\" \"%1\""
+
+[HKEY_CLASSES_ROOT\*\shell\DecryptFileWithRust]
+@="Decrypt with My App"
+; Native Windows icon: Open Padlock (Unlocked Drive)
+"Icon"="imageres.dll,-116"
+
+[HKEY_CLASSES_ROOT\*\shell\DecryptFileWithRust\command]
+@="\"%RUTA_AL_EXE%\" \"decrypt\" \"%1\""
